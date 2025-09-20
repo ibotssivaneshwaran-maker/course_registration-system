@@ -1,0 +1,48 @@
+package com.example.courseRegistrationSystem;
+
+import jakarta.persistence.Entity;
+import jakarta.persistence.Id;
+
+@Entity
+public class Course {
+
+	@Id
+	private String courseId;
+	private String courseName;
+	private String trainer;
+	private String durationInweeks;
+
+	// Getters and setters...
+
+	public String getCourseId() {
+		return courseId;
+	}
+
+	public void setCourseId(String courseId) {
+		this.courseId = courseId;
+	}
+
+	public String getCourseName() {
+		return courseName;
+	}
+
+	public void setCourseName(String courseName) {
+		this.courseName = courseName;
+	}
+
+	public String getTrainer() {
+		return trainer;
+	}
+
+	public void setTrainer(String trainer) {
+		this.trainer = trainer;
+	}
+
+	public String getDurationInweeks() {
+		return durationInweeks;
+	}
+
+	public void setDurationInweeks(String durationInweeks) {
+		this.durationInweeks = durationInweeks;
+	}
+}

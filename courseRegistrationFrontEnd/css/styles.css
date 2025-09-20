@@ -1,0 +1,89 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, #222831, #393E46);
+  color: #EEEEEE;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+h2 {
+  font-size: 2.2rem;
+  margin-bottom: 1.5rem;
+  color: #00FFF5;
+  text-shadow: 0 0 5px #00FFF5, 0 0 10px #00FFF5;
+}
+
+.card, form {
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  padding: 2rem 2.5rem;
+  border-radius: 1rem;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.4);
+  width: 90%;
+  max-width: 450px;
+}
+
+label {
+  display: block;
+  margin-top: 1rem;
+  color: #EEEEEE;
+  font-weight: 600;
+}
+
+input, select {
+  width: 100%;
+  padding: 0.7rem;
+  margin-top: 0.4rem;
+  background: #393E46;
+  color: #EEEEEE;
+  border: 2px solid #00ADB5;
+  border-radius: 8px;
+  outline: none;
+  transition: 0.3s;
+}
+
+input:focus, select:focus {
+  border-color: #FF2E63;
+  box-shadow: 0 0 5px #FF2E63;
+}
+
+button {
+  width: 100%;
+  margin-top: 1.5rem;
+  padding: 0.8rem;
+  font-size: 1rem;
+  background: #00ADB5;
+  color: #fff;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.4s ease;
+  font-weight: 600;
+  box-shadow: 0 0 10px #00ADB5, 0 0 20px #00ADB5;
+}
+
+button:hover {
+  background: #FF2E63;
+  box-shadow: 0 0 10px #FF2E63, 0 0 20px #FF2E63;
+  transform: scale(1.05);
+}
+
+footer {
+  margin-top: 2rem;
+  text-align: center;
+  color: #AAAAAA;
+  font-size: 0.9rem;
+  padding: 1rem;
+}

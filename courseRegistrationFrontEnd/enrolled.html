@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Enrolled Students</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/enrolled.css">
+</head>
+<body>
+  <h2 class="table-title">👩‍🎓 Enrolled Students</h2>
+  <table class="styled-table" id="enrolledTable">
+    <thead>
+      <tr>
+        <th>ID</th>
+        <th>Name</th>
+        <th>Email</th>
+        <th>Course</th>
+      </tr>
+    </thead>
+    <tbody id="availcourse"></tbody>
+  </table>
+  <script>
+    window.onload = function() {
+      fetch("http://localhost:8080/admin/courses-enrolled")
+        .then(res => res.json())
+        .then(data => {
+          const table = document.getElementById("availcourse");
+          data.forEach(d => {
+            const row = `<tr><td>${d.id}</td><td>${d.name}</td><td>${d.emailId}</td><td>${d.courseName}</td></tr>`;
+            table.innerHTML += row;
+          });
+        });
+    }
+  </script>
+</body>
+</html>

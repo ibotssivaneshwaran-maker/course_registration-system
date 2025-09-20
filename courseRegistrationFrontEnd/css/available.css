@@ -1,0 +1,38 @@
+body {
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(to right, #fbc2eb, #a6c1ee);
+  padding: 3rem;
+  color: #333;
+}
+
+table {
+  margin: auto;
+  border-collapse: collapse;
+  width: 90%;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+  background-color: #ffffffcc;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+th, td {
+  padding: 1rem;
+  text-align: center;
+  border-bottom: 1px solid #ddd;
+}
+
+th {
+  background-color: #6a11cb;
+  color: #fff;
+  font-size: 1rem;
+  letter-spacing: 0.5px;
+}
+
+tr:nth-child(even) {
+  background-color: #f9f9f9;
+}
+
+tr:hover {
+  background-color: #f1f1f1;
+  transition: 0.3s;
+}
